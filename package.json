@@ -1,0 +1,12 @@
+{
+  "name": "br-jewels-inc",
+  "version": "1.0.0",
+  "description": "BR Jewels Inc - Elegant Jewelry Showcase",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "keywords": ["jewelry", "rings", "diamonds", "chains"],
+  "author": "BR Jewels Inc",
+  "license": "MIT"
+}
